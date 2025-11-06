@@ -1,0 +1,110 @@
+body {
+    background-image: url(wallpaperflare.com_wallpaper.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.header {
+    text-align: center;
+    justify-content: center;
+    font-family: cursive;
+    color: black;
+    text-shadow: 2px 2px 4px #ffffff;
+    margin-top: 20px;
+    font-size: 35px;
+}
+.carousel {
+
+    margin: 100px auto;
+    width: 80%;
+    border: 5px solid blueviolet;
+    display: flex;
+    overflow-x: auto;
+    border-radius: 15px;
+}
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.group {
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 10s infinite linear;
+    padding-right: 1em;
+}
+
+.card {
+    border: 2px solid black;
+    flex: 0 0 5em;
+    height: 0.9em;
+    padding: 19px;
+    background: aquamarine;
+    font-size: 2rem;
+    font-family: cursive;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+}
+
+.card a {
+    text-decoration: none;
+    color: blueviolet;
+}
+
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+.wrapper {
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+
+.wrapper2 {
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+    flex-direction: row-reverse;
+}
+
+
+.fri_title {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-family: cursive;
+    margin-bottom: 2rem;
+    text-shadow: 4px 4px 7px black;
+    color: violet;
+}
+.frintro {
+    flex: 1;
+    font-family: cursive;
+    font-size: 1.28rem;
+}
+
+.frideo {
+    border-radius: 3em;
+    border: 5px solid crimson;
+    margin-left: 2rem;
+}
+
+.frintro p {
+    background-color: blueviolet;
+    padding: 25px 25px;
+    border: 7px solid aqua;
+    border-radius: 25px;
+}
